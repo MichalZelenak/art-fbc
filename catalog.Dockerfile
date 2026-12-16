@@ -29,5 +29,5 @@ LABEL io.openshift.build.source-location=https://github.com/openshift/gcp-filest
 LABEL io.openshift.build.commit.id=5456d1ac907e5a07e20457d9e3fe4874b6bc4d46
 LABEL com.redhat.art.name=ose-gcp-filestore-csi-driver-operator-fbc
 LABEL com.redhat.art.nvr=ose-gcp-filestore-csi-driver-operator-fbc-4.12.0-20261216065932
-LABEL com.redhat.art.bundle.pullspec=registry.redhat.io/openshift4/ose-gcp-filestore-csi-driver-operator-bundle@sha256:aa57b6bbc1323b416342114a3c1e817e57032cdc2651bd9574cbc590878c7793
+LABEL com.redhat.art.bundle.pullspec=registry.redhat.io/openshift4/ose-gcp-filestore-csi-driver-operator-bundle@sha256:71729a029377e684f77d50882e103cc14fa53554436b153a8b844f56f1bf5588
 LABEL com.redhat.art.private-fixes=false
