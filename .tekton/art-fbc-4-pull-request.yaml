@@ -385,7 +385,7 @@ spec:
         - name: name
           value: validate-fbc
         - name: bundle
-          value: quay.io/xdaile/validate-fbc:task-opm-auth@sha256:3ef7386aca7e92060056543c3e286fce1e2eb420b04ab5c094a5f3f1592e71df
+          value: quay.io/xdaile/opm_bug_copy:task-opm-auth@sha256:3ef7386aca7e92060056543c3e286fce1e2eb420b04ab5c094a5f3f1592e71df
         - name: kind
           value: task
         resolver: bundles
