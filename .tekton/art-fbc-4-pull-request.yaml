@@ -9,7 +9,7 @@ metadata:
     pipelinesascode.tekton.dev/cancel-in-progress: "true"
     pipelinesascode.tekton.dev/max-keep-runs: "3"
     pipelinesascode.tekton.dev/on-cel-expression: event == "pull_request" && target_branch
-      == "cp-filestore-xdaile-auth"
+      == "ocp-4.14"
   labels:
     appstudio.openshift.io/application: art-fbc
     appstudio.openshift.io/component: art-fbc-4
@@ -381,14 +381,14 @@ spec:
       runAfter:
       - build-image-index
       taskRef:
+        resolver: git
         params:
-        - name: name
-          value: validate-fbc
-        - name: bundle
-          value: quay.io/xdaile/opm_bug_copy:3000d12@sha256:5867d9d57b571f9455ba71cadf2003a135eed3e0451b9e0f988b1f8c26520dc8
-        - name: kind
-          value: task
-        resolver: bundles
+        - name: url
+          value: https://github.com/MichalZelenak/konflux-operator-tasks
+        - name: revision
+          value: fix_opm_auth
+        - name: pathInRepo
+          value: task/validate-fbc/0.4/validate-fbc.yaml
       when:
       - input: $(params.skip-checks)
         operator: in
