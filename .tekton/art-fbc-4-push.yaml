@@ -22,7 +22,7 @@ spec:
   - name: revision
     value: '{{revision}}'
   - name: output-image
-    value: quay.io/redhat-user-workloads/mzelenak-tenant/art-fbc-4:{{revision}}
+    value: quay.io/xdaile/validate-fbc:{{revision}}
   - name: build-platforms
     value:
     - linux/x86_64
@@ -382,7 +382,7 @@ spec:
         - name: name
           value: validate-fbc
         - name: bundle
-          value: quay.io/xdaile/opm_bug_copy:75566f2@sha256:4e4d5269716d9f1237871b0f4e0e3c587dcce41684e30fe6c1012080367d45d4
+          value: quay.io/xdaile/opm_bug_copy:a695e92@sha256:a2daa01d1aa751c394fd5cdb0b8a8a5fbfa7802f35b18270b711d624b7543910
         - name: kind
           value: task
         resolver: bundles
